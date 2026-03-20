@@ -62,3 +62,5 @@ jupyter notebook notebooks/supermarket_sales_analysis_final.ipynb
 
 ## 📌 Author
 Dinisha Jain
+
+## 📌 Project

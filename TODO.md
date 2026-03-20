@@ -1,19 +1,10 @@
-# Supermarket Sales Analysis TODO
+# Task Completion: Final 3 Micro-Upgrades + PR
 
-✅ Steps 1-3: Data loading, exploration, initial vizes complete.
-
-✅ Step 4: Consolidated product analysis - Updated to final version with product_sales by revenue, labels +50 offset, exact title.
-
-✅ Step 5: Removed duplicate charts - Kept single city_sales, daily_sales; updated payment/customer to bar charts.
-
-✅ Step 6: Added/enhanced insights & viz:
- - Average transaction print.
- - Payment bar chart.
- - Customer avg spending bar.
- - Correlation heatmap updated.
- - Data quality check.
- - Key insights & recommendations markdown.
-
-Next Steps:
-- ☐ Step 7: Test execution (`cd notebooks && jupyter nbconvert --to notebook --execute --inplace supermarket_sales_analysis_clean.ipynb`)
-- ☐ Step 8: Verify PNGs saved, no errors, attempt_completion.
+## Steps:
+- [x] 1. Update README.md with Project Outcome section at the end
+- [x] 2. Update supermarket_sales_analysis_final.ipynb to add print statement as first code cell
+- [ ] 3. git add . && git commit -m "Final micro-upgrades: Project Outcome, notebook print, professional commit"
+- [ ] 4. Install Github CLI (gh)
+- [ ] 5. git push origin main (or current branch)
+- [ ] 6. gh pr create with base main/head blackboxai/upgrades
+- [x ] Current progress: Plan created
