@@ -1,4 +1,3 @@
- blackboxai/supermarket-sales-analysis
 # 📊 Supermarket Sales Data Analysis
 
 ## 📌 Project Overview
