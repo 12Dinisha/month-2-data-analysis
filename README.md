@@ -121,7 +121,14 @@ Dinisha Jain
 ## 🚀 Portfolio Complete! 
 [View Unified Portfolio](portfolio/index.html) | All visualizations generated ✅
 
+## 🎬 Week 6: Professional Presentation & Demo Ready
+**Professional Package:**
+- **[Presentation Slides](presentation/slides.html)**: Reveal.js deck (print→PDF, browser demo)
+- **[Demo Script](presentation/demo_script.md)**: 5-min OBS recording guide 
+- **[Submission Guide](submission_instructions.md)**: Zip packaging + git finalization
+
 **Week 5 Integration:** Unified structure, summary report, code utils in src/, full viz gallery.
+**Week 6 Complete:** Presentation, demo prep, submission-ready ✅
 
 ## 📌 Author
 Dinisha Jain

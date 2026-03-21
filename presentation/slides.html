@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Data Analysis Portfolio - Dinisha Jain</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/theme/black.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/theme/serif.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        .reveal .metric { font-size: 1.4em; font-weight: bold; color: #4ECDC4; }
+        .reveal img { border-radius: 10px; max-height: 400px; }
+        .reveal section { text-align: left; }
+        .reveal h1, .reveal h2 { text-align: center; }
+        .r-stretch { height: 100%; }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <section>
+                <h1><i class="fas fa-chart-line"></i><br>Data Analysis Portfolio</h1>
+                <h2>Dinisha Jain</h2>
+                <p>5 Multi-Domain Projects | Python Data Science</p>
+                <p class="fragment">Retail • Education • Climate • Healthcare • Finance</p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-table"></i> Portfolio Summary Metrics</h2>
+                <table style="font-size: 0.8em; margin: auto;">
+                    <tr><th>Project</th><th>Domain</th><th>Key Metric</th></tr>
+                    <tr><td>1. Supermarket</td><td>Retail</td><td class="metric">34% Electronics Revenue</td></tr>
+                    <tr><td>2. Student Perf.</td><td>Education</td><td class="metric">Test Prep +15% Pass</td></tr>
+                    <tr><td>3. Weather</td><td>Climate</td><td class="metric">LA 20.1°C Hottest</td></tr>
+                    <tr><td>4. COVID Health</td><td>Healthcare</td><td class="metric">73% Case Reduction</td></tr>
+                    <tr><td>5. House Prices</td><td>Finance</td><td class="metric">City Center +76% Premium</td></tr>
+                </table>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-shopping-cart"></i> Project 1: Supermarket Sales</h2>
+                <p>Naypyitaw highest revenue | Food &amp; Beverages dominate</p>
+                <img class="r-stretch" src="../visualizations/city_sales.png" alt="City Sales">
+                <p class="fragment"><a href="../notebooks/supermarket_sales_analysis_final.ipynb">Full Notebook</a></p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-graduation-cap"></i> Project 2: Student Performance</h2>
+                <p>Test prep +15.4% | Attendance >90% = +27pts</p>
+                <p class="fragment">Female outperform males by 4.1pts avg</p>
+                <p class="fragment"><a href="../notebooks/project2_student_performance_analysis.ipynb">View Analysis</a></p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-cloud-sun"></i> Project 3: Weather Analysis</h2>
+                <p>LA hottest avg 20.1°C | NYC summer 30°C+ | Chicago windiest</p>
+                <img src="../visualizations/project3_temp_time_series.png" alt="Temp Time Series">
+                <p class="fragment">Temp-precip corr r=-0.45</p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-virus"></i> Project 4: COVID Healthcare</h2>
+                <p><span class="metric">Vaccines: 73% case reduction</span></p>
+                <p>NYC peak 9k cases/day (Jan 2021)</p>
+                <img src="../visualizations/project4_cases_timeseries.png" alt="Cases Timeseries">
+            </section>
+
+            <section>
+                <h2><i class="fas fa-home"></i> Project 5: House Prices Finance</h2>
+                <p>City Center +76% premium | Area-price r=0.62</p>
+                <img src="../visualizations/" alt="House Prices Viz" style="max-height:300px;">
+                <p class="fragment">Villas best performing property type</p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-tools"></i> Technical Skills</h2>
+                <ul style="font-size: 1.2em;">
+                    <li class="fragment"><i class="fab fa-python"></i> Python / Pandas / NumPy</li>
+                    <li class="fragment"><i class="fas fa-chart-bar"></i> Matplotlib / Seaborn</li>
+                    <li class="fragment"><i class="fab fa-github"></i> Jupyter / Git</li>
+                    <li class="fragment"><i class="fas fa-search"></i> EDA / Stats / Insights</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Q&amp;A</h2>
+                <p><i class="fas fa-envelope"></i> Contact: dinisha@example.com</p>
+                <p><i class="fab fa-github"></i> <a href="https://github.com/12Dinisha/month-2-data-analysis">Full Repo</a></p>
+                <p class="fragment"><a href="../portfolio/index.html">Interactive Portfolio</a></p>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/zoom/plugin.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/notes/plugin.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/search/plugin.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/markdown/plugin.js"></script>
+
+    <script>
+        Reveal.initialize({
+            hash: true,
+            transition: 'slide',
+            width: '100%',
+            height: '100%',
+            margin: 0.1,
+            plugins: [ RevealZoom, RevealNotes, RevealSearch, RevealMarkdown ]
+        });
+    </script>
+</body>
+</html>
