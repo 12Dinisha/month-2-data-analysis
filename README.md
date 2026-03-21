@@ -69,8 +69,8 @@ Dinisha Jain
 | 1. Supermarket Sales | ✅ Complete | 34.1% Electronics revenue |
 | 2. Student Performance | ✅ Complete | 78.4% pass rate |
 | 3. Weather Analysis | ✅ Complete | LA avg 20.1°C (hottest) |
-| 4. Healthcare | ⏳ Planned | - |
-| 5. Finance | ⏳ Planned | - |
+| 4. Healthcare (COVID) | ✅ Complete | Vaccine reduced cases 73% |
+| 5. Finance (Real Estate) | ✅ Complete | City Center +76% price premium |
 
 ## Project 2: Student Performance Analysis 🏫
 **Status**: ✅ Complete
@@ -96,4 +96,30 @@ Dinisha Jain
 **[View Analysis](notebooks/project3_weather_analysis.ipynb)**  
 **[Full Report](reports/project3_weather_analysis_report.md)**
 
-## 📌 Project
+## Project 4: COVID Healthcare Analysis 🏥
+**Status**: ✅ Complete
+
+**Key Findings**:
+- NYC peak 9k cases/day (Jan 2021)
+- Vaccines: **73% avg case reduction**
+- Cases-hospitalizations r=0.98
+
+**[View Analysis](notebooks/project4_covid_healthcare_analysis.ipynb)**  
+**[Full Report](reports/project4_covid_analysis_report.md)**
+
+## Project 5: Real Estate Finance Analysis 🏠
+**Status**: ✅ Complete
+
+**Key Findings**:
+- Area corr w/price: **0.62**
+- City Center: **+76%** vs Rural
+- Villas best performing type
+
+**[View Analysis](notebooks/project5_house_prices_finance_analysis.ipynb)**  
+**[Full Report](reports/project5_house_prices_report.md)**
+
+## 🚀 Next Steps
+Run notebooks to generate all visualizations!
+
+## 📌 Author
+Dinisha Jain
