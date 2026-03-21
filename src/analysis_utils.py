@@ -31,7 +31,6 @@ def plot_temp_timeseries(df, time_col='date', y_col='temp_avg', hue_col='city', 
     plt.tight_layout()
     if save_path:
         plt.savefig(save_path, dpi=300, bbox_inches='tight')
-    plt.show()
 
 def plot_seasonal_box(df, x_col='season', y_col='temp_avg', hue_col='city', save_path=None):
     \"\"\"Seasonal boxplot.\"\"\"
