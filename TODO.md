@@ -1,19 +1,14 @@
-# Supermarket Sales Analysis TODO
+# Multi-Domain Data Analysis Portfolio TODO
 
-✅ Steps 1-3: Data loading, exploration, initial vizes complete.
+## Completed:
+- [x] Project 1: Supermarket Sales Analysis (notebooks, viz, README summary)
 
-✅ Step 4: Consolidated product analysis - Updated to final version with product_sales by revenue, labels +50 offset, exact title.
+## Project 2: Student Performance Analysis ✅ Complete\n\n## Project 3: Weather Data Analysis (Next)\n- [ ] 1. Source/create weather dataset\n- [ ] 2. Create analysis notebook\n- [ ] 3. Temperature trends, seasonal analysis\n- [ ] 4. Generate visualizations\n- [ ] 5. Create report"
 
-✅ Step 5: Removed duplicate charts - Kept single city_sales, daily_sales; updated payment/customer to bar charts.
 
-✅ Step 6: Added/enhanced insights & viz:
- - Average transaction print.
- - Payment bar chart.
- - Customer avg spending bar.
- - Correlation heatmap updated.
- - Data quality check.
- - Key insights & recommendations markdown.
+## Future:
+- Project 3: Weather Data Analysis
+- Project 4: Healthcare Analysis
+- Project 5: Finance Analysis
+- Portfolio integration, PDF reports, presentation
 
-Next Steps:
-- ☐ Step 7: Test execution (`cd notebooks && jupyter nbconvert --to notebook --execute --inplace supermarket_sales_analysis_clean.ipynb`)
-- ☐ Step 8: Verify PNGs saved, no errors, attempt_completion.
