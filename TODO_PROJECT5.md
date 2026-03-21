@@ -8,8 +8,8 @@
 ### 2. Create analysis notebook ✅ Complete
 - notebooks/project5_house_prices_finance_analysis.ipynb
 
-### 3. Price trends, location/property analysis, market insights ⏳ Pending
-- Generate visualizations: price_area_scatter.png, location_boxplot.png, property_type_bar.png, bedrooms_price.png, age_price_corr.png
+### 3. Price trends, location/property analysis, market insights ✅ Complete
+- [x] Generated visualizations: price_area_scatter.png, location_boxplot.png, property_type_bar.png, bedrooms_price.png, age_price_corr.png
 
 ### 4. Create report ✅ Complete
 - reports/project5_house_prices_report.md

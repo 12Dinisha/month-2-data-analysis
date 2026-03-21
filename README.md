@@ -118,8 +118,10 @@ Dinisha Jain
 **[View Analysis](notebooks/project5_house_prices_finance_analysis.ipynb)**  
 **[Full Report](reports/project5_house_prices_report.md)**
 
-## 🚀 Next Steps
-Run notebooks to generate all visualizations!
+## 🚀 Portfolio Complete! 
+[View Unified Portfolio](portfolio/index.html) | All visualizations generated ✅
+
+**Week 5 Integration:** Unified structure, summary report, code utils in src/, full viz gallery.
 
 ## 📌 Author
 Dinisha Jain
