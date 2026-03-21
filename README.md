@@ -61,8 +61,47 @@ pip install -r requirements.txt
 jupyter notebook notebooks/supermarket_sales_analysis_final.ipynb
 ```
 
+blackboxai/project3-weather-analysis
+# 📌 Author
+Dinisha Jain
+
+## 🏆 Multi-Domain Portfolio Progress
+| Project | Status | Key Metric |
+|---------|--------|------------|
+| 1. Supermarket Sales | ✅ Complete | 34.1% Electronics revenue |
+| 2. Student Performance | ✅ Complete | 78.4% pass rate |
+| 3. Weather Analysis | ✅ Complete | LA avg 20.1°C (hottest) |
+| 4. Healthcare | ⏳ Planned | - |
+| 5. Finance | ⏳ Planned | - |
+
+## Project 2: Student Performance Analysis 🏫
+**Status**: ✅ Complete
+
+**Key Findings**:
+- Test prep boosts pass rates by **15.4%**
+- Attendance >90% correlates with **+27pt** score improvement
+- Female students outperform males by **4.1pts** avg
+- Master's educated parents: **92%** pass rate
+
+**[View Analysis](notebooks/project2_student_performance_analysis.ipynb)**  
+**[Full Report](reports/project2_student_analysis_report.md)**
+
+## Project 3: Weather Analysis 🌤️
+**Status**: ✅ Complete
+
+**Key Findings**:
+- LA hottest avg 20.1°C (+7.8°C vs Chicago)
+- NYC summer peaks 30°C+, high humidity
+- Chicago coldest winters (-7°C), windiest 22km/h
+- Temp-precip correlation r=-0.45
+
+**[View Analysis](notebooks/project3_weather_analysis.ipynb)**  
+**[Full Report](reports/project3_weather_analysis_report.md)**
+
+## 📌 Project
+
 # 📌 Author\nDinisha Jain\n\n## 🏆 Multi-Domain Portfolio Progress\n| Project | Status | Key Metric |\n|---------|--------|------------|\n| 1. Supermarket Sales | ✅ Complete | 34.1% Electronics revenue |\n| 2. Student Performance | ✅ Complete | 78.4% pass rate |\n| 3. Weather Analysis | ⏳ Planned | - |\n| 4. Healthcare | ⏳ Planned | - |\n| 5. Finance | ⏳ Planned | - |\n\n## Project 2: Student Performance Analysis 🏫\n**Status**: ✅ Complete\n\n**Key Findings**:\n- Test prep boosts pass rates by **15.4%**\n- Attendance >90% correlates with **+27pt** score improvement\n- Female students outperform males by **4.1pts** avg\n- Master's educated parents: **92%** pass rate\n\n**[View Analysis](notebooks/project2_student_performance_analysis.ipynb)**  \n**[Full Report](reports/project2_student_analysis_report.md)**\n\n## 📌 Project
-=======
+
 📊 Month 2 – Data Analysis & Visualization Portfolio
 👩‍💻 Author: Dinisha Jain
 
@@ -109,4 +148,5 @@ Matplotlib
 Seaborn
 
 Jupyter Notebook
+ main
  main
