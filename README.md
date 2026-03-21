@@ -60,7 +60,4 @@ pip install -r requirements.txt
 jupyter notebook notebooks/supermarket_sales_analysis_final.ipynb
 ```
 
-## 📌 Author
-Dinisha Jain
-
-## 📌 Project
+# 📌 Author\nDinisha Jain\n\n## 🏆 Multi-Domain Portfolio Progress\n| Project | Status | Key Metric |\n|---------|--------|------------|\n| 1. Supermarket Sales | ✅ Complete | 34.1% Electronics revenue |\n| 2. Student Performance | ✅ Complete | 78.4% pass rate |\n| 3. Weather Analysis | ⏳ Planned | - |\n| 4. Healthcare | ⏳ Planned | - |\n| 5. Finance | ⏳ Planned | - |\n\n## Project 2: Student Performance Analysis 🏫\n**Status**: ✅ Complete\n\n**Key Findings**:\n- Test prep boosts pass rates by **15.4%**\n- Attendance >90% correlates with **+27pt** score improvement\n- Female students outperform males by **4.1pts** avg\n- Master's educated parents: **92%** pass rate\n\n**[View Analysis](notebooks/project2_student_performance_analysis.ipynb)**  \n**[Full Report](reports/project2_student_analysis_report.md)**\n\n## 📌 Project
